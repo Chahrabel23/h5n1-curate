@@ -1,0 +1,223 @@
+accession	host	geo	collection_date	serotype	length	amb_frac	inclusion_reason
+DQ997253.1		China		H5N1	1779	0.0	nonstandard_date;host_absent
+FJ750571.1	Gallus gallus	Belgium: Provincie Limburg	29-Jun-1999	H5N2	1695	0.0	off_target_subtype;nonstandard_date
+FJ805962.1	swine	Belgium: East Flanders	1998	H1N1	1745	0.0	off_target_subtype;nonstandard_date
+HM440083.1	swine	Indonesia	2006	H5N1	1707	0.0	nonstandard_date
+HM440099.1	swine	Indonesia	2006	H5N1	1707	0.0	nonstandard_date
+HM440107.1	swine	Indonesia	2006	H5N1	1707	0.0	nonstandard_date
+HM440115.1	swine	Indonesia	2007	H5N1	1707	0.0	nonstandard_date
+HM440131.1	swine	Indonesia	2007	H5N1	1707	0.0	nonstandard_date
+HM440139.1	swine	Indonesia	2006	H5N1	1707	0.00059	nonstandard_date
+HQ104926.1	Homo sapiens	Germany: Hamburg	Jun-2009	H1N1	1721	0.0	off_target_subtype;nonstandard_date
+HQ111364.1	Homo sapiens	Germany: Hamburg	Apr-2009	H1N1	1701	0.0	off_target_subtype;nonstandard_date
+JN634875.1	chicken	Thailand	2004	H5N1	1778	0.0	nonstandard_date
+KM027999.1	swine	China	27-Feb-2011	H5N1	1707	0.0	nonstandard_date
+PQ278123.1	chicken	China	28-Dec-2023	H5N1	1747	0.0	nonstandard_date
+PQ435218.1	Homo sapiens	USA: California	01-Oct-2024	H5N1	1733	0.0	nonstandard_date
+PQ468757.1	Homo sapiens	USA: California	07-Oct-2024	H5N1	1735	0.0	nonstandard_date
+PQ493718.1	Homo sapiens	USA: California	10-Oct-2024	H5N1	1751	0.00057	nonstandard_date
+PQ524068.1	Homo sapiens	USA: California	16-Oct-2024	H5N1	1735	0.0	nonstandard_date
+PQ525413.1	Homo sapiens	USA: Washington	18-Oct-2024	H5N1	1733	0.0	nonstandard_date
+PQ525416.1	Homo sapiens	USA: Washington	18-Oct-2024	H5N1	1735	0.0	nonstandard_date
+PQ525420.1	Homo sapiens	USA: Washington	18-Oct-2024	H5	1733	0.0	off_target_subtype;nonstandard_date
+PQ573554.1	Homo sapiens	USA: Washington	18-Oct-2024	H5N1	1751	0.0	nonstandard_date
+PQ573562.1	Homo sapiens	USA: Washington	18-Oct-2024	H5N1	1751	0.0	nonstandard_date
+PQ615335.1	Homo sapiens	USA: California	25-Oct-2024	H5N1	1733	0.0	nonstandard_date
+PQ615343.1	Homo sapiens	USA: California	24-Oct-2024	H5N1	1751	0.0	nonstandard_date
+PQ615353.1	Homo sapiens	USA: California	09-Oct-2024	H5N1	1751	0.0	nonstandard_date
+PQ615366.1	Homo sapiens	USA: Washington	29-Oct-2024	H5N1	1751	0.0	nonstandard_date
+PQ686577.1	Homo sapiens	USA: California	07-Nov-2024	H5N1	1715	0.0	nonstandard_date
+PQ686583.1	Homo sapiens	USA: California	12-Nov-2024	H5N1	1733	0.0	nonstandard_date
+PQ686586.1	Homo sapiens	USA: California	07-Nov-2024	H5N1	1735	0.06859	high_ambiguity;nonstandard_date
+PQ686588.1	Homo sapiens	USA: California	07-Nov-2024	H5N1	1751	0.0	nonstandard_date
+PQ686604.1	Homo sapiens	USA: California	18-Nov-2024	H5N1	1751	0.0	nonstandard_date
+PQ687558.1	Homo sapiens	USA: California	07-Nov-2024	H5N1	1715	0.0	nonstandard_date
+PQ773299.1	Homo sapiens	USA: California	22-Nov-2024	H5N1	1735	0.0	nonstandard_date
+PQ790077.1	Homo sapiens	USA: California	06-Dec-2024	H5N1	1751	0.0	nonstandard_date
+PQ809558.1	Homo sapiens	USA: Louisiana	11-Dec-2024	H5N1	1751	0.00114	nonstandard_date
+PQ885521.1	Homo sapiens	USA: Washington	23-Oct-2024	H5N1	1751	0.0	nonstandard_date
+PV033329.1	Homo sapiens	United Kingdom: England	Jan-2025	H5N1	1704	0.00059	nonstandard_date
+PV113341.1	Homo sapiens	USA: Nevada	04-Feb-2025	H5N1	1749	0.0	nonstandard_date
+PV132390.1	Bos taurus	USA: Kansas	12-Apr-2024	H5N1	1704	0.0	nonstandard_date
+PV132398.1	Bos taurus	USA: New Mexico	01-Apr-2024	H5N1	1704	0.0	nonstandard_date
+PV132406.1	Bos taurus	USA: Kansas	12-Apr-2024	H5N1	1704	0.00293	nonstandard_date
+PV132422.1	Bos taurus	USA: New Mexico	01-Apr-2024	H5N1	1704	0.0	nonstandard_date
+PV133375.1	Bos taurus	USA: Texas	04-Jul-2024	H5N1	1704	0.0	nonstandard_date
+PV162488.1	cat	India: Chhindwara	15-Jan-2025	H5N1	1704	0.0	nonstandard_date
+PV344195.1	Homo sapiens	USA: Ohio	12-Feb-2025	H5N1	1751	0.0	nonstandard_date
+PV601935.1	swine	USA: Kansas	Nov-2024	H5N1	1737	0.0	nonstandard_date
+PV601943.1	swine	USA: Kansas	Nov-2024	H5N1	1737	0.0	nonstandard_date
+PV601959.1	swine	USA: Kansas	Nov-2024	H5N1	1704	0.0	nonstandard_date
+PV612029.1	Homo sapiens	Canada: British_Columbia	24-Feb-2025	H5N1	1704	0.0	nonstandard_date;geo_needs_harmonisation
+PV643498.1	Bos taurus	USA: Ohio	19-Apr-2024	H5N1	1704	0.0	nonstandard_date
+PV643514.1	Bos taurus	USA: Ohio	29-Mar-2024	H5N1	1704	0.0	nonstandard_date
+PV643522.1	Bos taurus	USA: Ohio	29-Mar-2024	H5N1	1704	0.0	nonstandard_date
+PV716315.1	cat	Bangladesh: Gudhnile Chowdhury para, Siddirgonj, Narayongonj	21-Apr-2025	H5N1	1771	0.00113	nonstandard_date;geo_needs_harmonisation
+PV717655.1	Sterna hirundinacea	Argentina: Chubut	24-Oct-2023	H5N1	1755	0.0	nonstandard_date
+PV717669.1	Larus dominicanus	Argentina: Chubut	19-Oct-2023	H5N1	1755	0.0	nonstandard_date
+PV717677.1	Leucocarbo atriceps	Argentina: Chubut	03-Nov-2023	H5N1	1755	0.0	nonstandard_date
+PV717685.1	Otaria byronia	Argentina: Chubut	12-Jan-2024	H5N1	1755	0.10484	high_ambiguity;nonstandard_date
+PV717725.1	Sterna hirundinacea	Argentina: Chubut	03-Nov-2023	H5N1	1755	0.0	nonstandard_date
+PV717757.1	Thalasseus eurygnatha	Argentina: Chubut	19-Nov-2023	H5N1	1755	0.0	nonstandard_date
+PV717773.1	Thalasseus maximus	Argentina: Chubut	19-Oct-2023	H5N1	1755	0.0	nonstandard_date
+PV717781.1	Thalasseus maximus	Argentina: Chubut	19-Nov-2023	H5N1	1755	0.0	nonstandard_date
+PV864981.1	Bos taurus	USA	06-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV864994.1	Bos taurus	USA	06-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865013.1	Bos taurus	USA	06-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865027.1	Bos taurus	USA	08-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865038.1	Bos taurus	USA	06-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865058.1	Bos taurus	USA	08-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865079.1	Bos taurus	USA	08-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865089.1	Bos taurus	USA	06-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865099.1	Bos taurus	USA	08-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PV865133.1	Bos taurus	USA	06-Dec-2024	H5N1	1704	0.0	nonstandard_date
+PX279431.1	Homo sapiens	USA: California	10-Jan-2025	H5N1	1713	0.0	nonstandard_date
+PX279438.1	Homo sapiens	USA: California	16-Dec-2024	H5N1	1733	0.00173	nonstandard_date
+PX393443.1	swine	Canada: British Columbia	15-Jan-2019	H1N1	1700	0.0	off_target_subtype;nonstandard_date
+PX393444.1	swine	Canada: Alberta	28-May-2020	H1N2	1700	0.0	off_target_subtype;nonstandard_date
+PX393445.1	swine	Canada: Alberta	09-May-2023	H1N2	1695	0.0	off_target_subtype;nonstandard_date
+PX393446.1	swine	Canada: Manitoba	21-Jun-2022	H1N2	1694	0.0	off_target_subtype;nonstandard_date
+PX393447.1	swine	Canada: Alberta	05-Jan-2021	H3N2	1699	0.0	off_target_subtype;nonstandard_date
+PX393448.1	swine	Canada: Alberta	08-Mar-2021	H3N2	1699	0.0	off_target_subtype;nonstandard_date
+PX393449.1	swine	Canada: Manitoba	25-Aug-2022	H3N2	1699	0.0	off_target_subtype;nonstandard_date
+PX622523.1	Painted stork	India	30-Aug-2025	H5N1	1753	0.0	nonstandard_date
+PX622531.1	Black-headed Ibis	India	28-Aug-2025	H5N1	1751	0.00286	nonstandard_date
+PX632395.1		India	20-May-2025	H5N1	1751	0.00114	nonstandard_date;host_absent
+PX632403.1		India	13-May-2025	H9N2	1735	0.0	off_target_subtype;nonstandard_date;host_absent
+PX632411.1		India	20-May-2025	H9N2	1684	0.0	off_target_subtype;nonstandard_date;host_absent
+PX632419.1		India	20-May-2025	H9N2	1684	0.0	off_target_subtype;nonstandard_date;host_absent
+PX632427.1		India	20-May-2025	H5N1	1751	0.0	nonstandard_date;host_absent
+PX632435.1		India	13-May-2025	H9N2	1735	0.0	off_target_subtype;nonstandard_date;host_absent
+PX632443.1		India	14-May-2025	H9N2	1735	0.0	off_target_subtype;nonstandard_date;host_absent
+PX632451.1		India	02-Jul-2025	H9N2	1735	0.0	off_target_subtype;nonstandard_date;host_absent
+PX781776.1	Sea Gull	Iraq: Sulaymaniyah, Dukan Lake	May-2024	H5N1	1769	0.0	nonstandard_date;geo_needs_harmonisation
+PX809199.1	cat	USA: NJ	2025-02-21	H5N1	1704	0.0	sector_or_host_coverage
+PX810008.1	cat	USA: CO	2025-01-31	H5N1	1704	0.0	sector_or_host_coverage
+PX817273.1	cat	USA: PA	2025-03-19	H5N1	1704	0.0	sector_or_host_coverage
+PX821621.1	Domestic Cat	USA: NJ	2025-06-25	H5N1	1704	0.0	sector_or_host_coverage
+PX823149.1	cat	USA: IA	2025-03-24	H5N1	1704	0.0	sector_or_host_coverage
+PX823173.1	cat	USA: OH	2025-02-14	H5N1	1704	0.0	sector_or_host_coverage
+PX823197.1	cat	USA: OK	2025-03-15	H5N1	1704	0.0	sector_or_host_coverage
+PX826086.1	cat	USA: IL	2025-03-21	H5N1	1704	0.0	sector_or_host_coverage
+PX826126.1	cat	USA: TX	2025-03-10	H5N1	1704	0.0	sector_or_host_coverage
+PX846046.1	South Polar Skua	Antarctica	04-Apr-2024	H5N1	1776	0.0	nonstandard_date
+PX846094.1	Southern Elephant Seal	South Georgia and the South Sandwich Islands	01-Feb-2025	H5N1	1776	0.0	nonstandard_date
+PX956739.1	goose	USA: Illinois	07-Jan-2025	H5N1	1704	0.0	nonstandard_date
+PX956755.1	Harbor Seal	USA: Illinois	14-Jan-2025	H5N1	1772	0.0	nonstandard_date
+PX956763.1	chicken	USA: Illinois	17-Jan-2025	H5N1	1704	0.0	nonstandard_date
+PX956787.1	turkey	USA: Indiana	11-Mar-2025	H5N1	1704	0.0	nonstandard_date
+PX956795.1	turkey	USA: Illinois	18-Mar-2025	H5N1	1704	0.0	nonstandard_date
+PZ009186.1	cat	USA: IL	2025-12-23	H5N1	1704	0.0	sector_or_host_coverage
+PZ009538.1	cat	USA: IL	2025-12-23	H5N1	1704	0.0	sector_or_host_coverage
+PZ039207.1	Homo sapiens	USA: Texas	Jan-2025	H5N1	1704	0.0	nonstandard_date
+PZ039251.1	Homo sapiens	USA: Louisiana	Oct-2025	H5N1	1704	0.0	nonstandard_date
+PZ039261.1	Homo sapiens	Hong Kong	Oct-2022	H5N1	1701	0.0	nonstandard_date
+PZ154008.1	Domestic Cat	USA: WA	2026-01-09	H5N1	1704	0.0	sector_or_host_coverage
+PZ225338.1	Alectorobius maritimus	France	06-Jun-2023	H5N1	1704	0.0	nonstandard_date
+PZ225361.1	Chroicocephalus genei	France	06-Jun-2023	H5N1	1704	0.0	nonstandard_date
+PZ346228.1	goose	USA: Illinois	27-Oct-2025	H5N1	1770	0.0	nonstandard_date
+PZ346244.1	chicken	USA: Illinois	17-Dec-2025	H5N1	1770	0.0	nonstandard_date
+PZ346252.1	chicken	USA: Illinois	19-Dec-2025	H5N1	1770	0.0	nonstandard_date
+PZ346260.1	chicken	USA: Illinois	19-Dec-2025	H5N1	1770	0.0	nonstandard_date
+PZ346268.1	Guinea fowl	USA: Illinois	14-Jan-2026	H5N1	1770	0.0	nonstandard_date
+PZ360765.1	Bos taurus	USA: Ohio	05-Apr-2024	H5N1	1704	0.0	nonstandard_date
+PZ871773.1	Homo sapiens	USA: Texas	2024-03-28	H5N1	1751	0.0	sector_or_host_coverage
+PZ884201.1	cat	Germany: Germany-BB	2025-11-24	H5N1	1751	0.0	geo_needs_harmonisation
+QB062332.1	Mink	USA: UT	2026-08-07	H5N1	1704	0.0	sector_or_host_coverage
+QB062340.1	Mink	USA: UT	2026-08-07	H5N1	1704	0.0	sector_or_host_coverage
+QB062348.1	Mink	USA: UT	2026-08-07	H5N1	1704	0.0	sector_or_host_coverage
+QB062356.1	Mink	USA: UT	2026-08-07	H5N1	1704	0.0	sector_or_host_coverage
+QB062364.1	Mink	USA: UT	2026-08-07	H5N1	1704	0.0	sector_or_host_coverage
+QB062372.1	Mink	USA: UT	2026-08-07	H5N1	1704	0.0	sector_or_host_coverage
+QB062404.1	cattle	USA: TX	2026-06-23	H5N1	1704	0.0	sector_or_host_coverage
+QB062420.1	cattle	USA: TX	2026-06-23	H5N1	1704	0.0	sector_or_host_coverage
+QB062428.1	cattle	USA: TX	2026-06-23	H5N1	1704	0.0	sector_or_host_coverage
+QB062452.1	cattle	USA: UT	2026-07-15	H5N1	1704	0.0	sector_or_host_coverage
+QB113899.1	chicken	USA: ID	2026-08-17	H5N1	1704	0.0	sector_or_host_coverage
+QB113915.1	duck	USA: SD	2026-08-19	H5N1	1704	0.0	sector_or_host_coverage
+QB113931.1	turkey	USA: SD	2026-08-20	H5N1	1704	0.0	sector_or_host_coverage
+QB133301.1	Environmental	USA: Wisconsin	2023	H5N1	1704	0.0	nonstandard_date;environmental_sector
+QB133309.1	Environmental	USA: Wisconsin	2023	H5N1	1704	0.0	nonstandard_date;environmental_sector
+QB133317.1	Environmental	USA: Wisconsin	2023	H5N1	1704	0.0	nonstandard_date;environmental_sector
+QB133343.1	duck	USA: SD	2026-08-17	H5N1	1704	0.0	sector_or_host_coverage
+QB184952.1	cattle	USA: UT	2026-07-29	H5N1	1704	0.0	sector_or_host_coverage
+QB184960.1	Hooded Merganser	USA: MA	2026-02-09	H5N1	1704	0.0	sector_or_host_coverage
+QB185016.1	Mute Swan	USA: NY	2026-08-21	H5N1	1704	0.0	sector_or_host_coverage
+QB185024.1	chicken	USA: ID	2026-08-21	H5N1	1704	0.0	sector_or_host_coverage
+QB185040.1	turkey	USA: MN	2026-08-30	H5N1	1704	0.0	sector_or_host_coverage
+QB222559.1	swan	Germany: Germany-SN	2025-12-08	H5N1	1747	0.0	geo_needs_harmonisation
+QB228047.1	chicken	USA: ID	2026-08-31	H5N1	1704	0.0	sector_or_host_coverage
+QB228111.1	turkey	USA: SD	2026-09-04	H5N1	1704	0.0	sector_or_host_coverage
+QB228143.1	turkey	USA: MN	2026-09-09	H5N1	1704	0.0	sector_or_host_coverage
+QB228183.1	cattle	USA: ID	2026-08-17	H5N1	1704	0.0	sector_or_host_coverage
+QB332481.1	duck	Laos: Xathany	18-Feb-2025	H5N1	1760	0.0	nonstandard_date
+QB336909.1	Mallard Duck	USA: MN	2026-08-28	H5N1	1704	0.0	sector_or_host_coverage
+QB336925.1	chicken	USA: MN	2026-09-17	H5N1	1704	0.0	sector_or_host_coverage
+QB336933.1	Domestic Goose	USA: MN	2026-09-17	H5N1	1704	0.0	sector_or_host_coverage
+QB336957.1	Peafowl	USA: MN	2026-09-19	H5N1	1704	0.0	sector_or_host_coverage
+QB337037.1	Canada Goose	USA: MN	2026-09-18	H5N1	1704	0.0	sector_or_host_coverage
+QB337085.1	Pigeon	USA: MN	2026-09-24	H5N1	1704	0.0	sector_or_host_coverage
+QB337181.1	chicken	USA: CA	2026-09-30	H5N1	1704	0.0	sector_or_host_coverage
+QB338042.1	Whooperswan	Mongolia: Arkhangai	08-Nov-2025	H5N1	1749	0.0	nonstandard_date
+QB366729.1	Homo sapiens	USA: Oregon, Hillsboro	2026-11-11	H5N1	1751	0.0	geo_needs_harmonisation
+QB371263.1	Mallard Duck	USA: MN	2026-08-26	H5N1	1704	0.0	sector_or_host_coverage
+QB371295.1	Mallard Duck	USA: MN	2026-09-04	H5N1	1704	0.0	sector_or_host_coverage
+QB371319.1	Mallard Duck	USA: MI	2026-09-23	H5N1	1704	0.0	sector_or_host_coverage
+QB371351.1	Chinese Goose	USA: WI	2026-10-02	H5N1	1704	0.0	sector_or_host_coverage
+QB371391.1	chicken	USA: MN	2026-10-05	H5N1	1704	0.0	sector_or_host_coverage
+QB371407.1	Guineafowl	USA: MN	2026-10-05	H5N1	1704	0.0	sector_or_host_coverage
+QB375042.1	Anas platyrhynchos	Bangladesh	27-Jun-2026	H5N1	1751	0.0	nonstandard_date
+QB375070.1	U	Bangladesh	27-Jun-2026	H5N1	1751	0.0	nonstandard_date;host_absent
+QB375088.1	U	Bangladesh	27-Jun-2026	H5N1	1751	0.0	nonstandard_date;host_absent
+QB375130.1	Anas platyrhynchos	Bangladesh	27-Jun-2026	H5N1	1751	0.0	nonstandard_date
+QB383049.1	Homo sapiens	USA: Oregon, Hillsboro	2026-11-15	H5N1	1751	0.0	geo_needs_harmonisation
+QB383766.1	American magpie	USA: ID	2023-01-04	H5N1	1704	0.00411	sector_or_host_coverage
+QB400728.1	blue-winged Teal	USA: KS	2026-09-12	H5N1	1704	0.0	sector_or_host_coverage
+QB400776.1	Turkey Vulture	USA: UT	2026-09-16	H5N1	1704	0.0	sector_or_host_coverage
+QB400784.1	Wild Goose	USA: UT	2026-09-15	H5N1	1704	0.0	sector_or_host_coverage
+QB400800.1	Harlequin Duck	USA: IL	2026-09-23	H5N1	1704	0.0	sector_or_host_coverage
+QB400840.1	Mallard Duck	USA: MI	2026-09-25	H5N1	1704	0.0	sector_or_host_coverage
+QB400872.1	Trumpeter Swan	USA: WI	2026-09-20	H5N1	1704	0.0	sector_or_host_coverage
+QB400880.1	Northern Shoveler	USA: CO	2026-09-24	H5N1	1704	0.0	sector_or_host_coverage
+QB400976.1	Peregrine Falcon	USA: WI	2026-09-25	H5N1	1704	0.0	sector_or_host_coverage
+QB401000.1	California Gull	USA: CA	2026-09-29	H5N1	1704	0.0	sector_or_host_coverage
+QB401056.1	Red-tailed Hawk	USA: MN	2026-10-03	H5N1	1704	0.0	sector_or_host_coverage
+QB401080.1	duck	USA: PR	2026-10-08	H5N1	1704	0.0	sector_or_host_coverage
+QB401096.1	duck	USA: WA	2026-10-05	H5N1	1704	0.0	sector_or_host_coverage
+QB401120.1	turkey	USA: MN	2026-10-07	H5N1	1704	0.0	sector_or_host_coverage
+QB401128.1	chicken	USA: OH	2026-10-09	H5N1	1704	0.0	sector_or_host_coverage
+QB432735.1	Wood Duck	USA: MN	2026-09-20	H5N1	1704	0.0	sector_or_host_coverage
+QB432743.1	Canada Goose	USA: MN	2026-09-19	H5N1	1704	0.0	sector_or_host_coverage
+QB432887.1	Green-winged Teal	USA: WI	2026-10-03	H5N1	1704	0.0	sector_or_host_coverage
+QB432911.1	Cinnamon Teal	USA: UT	2026-10-03	H5N1	1704	0.0	sector_or_host_coverage
+QB432919.1	Bald Eagle	USA: MN	2026-10-06	H5N1	1704	0.0	sector_or_host_coverage
+QB432927.1	Canada Goose	USA: WY	2026-10-05	H5N1	1704	0.0	sector_or_host_coverage
+QB432935.1	Mallard Duck	USA: MN	2026-09-12	H5N1	1704	0.0	sector_or_host_coverage
+QB432983.1	Mallard Duck	USA: MN	2026-09-12	H5N1	1704	0.0	sector_or_host_coverage
+QB433127.1	blue-winged Teal	USA: MT	2026-08-27	H5N1	1704	0.0	sector_or_host_coverage
+QB433159.1	Northern Pintail	USA: ND	2026-08-20	H5N1	1704	0.0	sector_or_host_coverage
+QB433191.1	Muscovy Duck	USA: MO	2026-10-06	H5N1	1704	0.0	sector_or_host_coverage
+QB433199.1	Mallard Duck	USA: WI	2026-09-18	H5N1	1704	0.0	sector_or_host_coverage
+QB433215.1	Canada Goose	USA: WI	2026-09-22	H5N1	1704	0.0	sector_or_host_coverage
+QB433223.1	Red-Billed Gull	USA: WI	2026-09-16	H5N1	1704	0.0	sector_or_host_coverage
+QB433239.1	Red-shouldered Hawk	USA: NV	2026-10-08	H5N1	1704	0.0	sector_or_host_coverage
+QB433247.1	Bald Eagle	USA: MN	2026-10-08	H5N1	1704	0.0	sector_or_host_coverage
+QB433287.1	chicken	USA: IL	2026-10-15	H5N1	1704	0.0	sector_or_host_coverage
+QB433311.1	chicken	USA: IL	2026-10-15	H5N1	1704	0.0	sector_or_host_coverage
+QB433319.1	Turkey Vulture	USA: WI	2026-10-13	H5N1	1704	0.0	sector_or_host_coverage
+QB433327.1	turkey	USA: WI	2026-10-16	H5N1	1704	0.0	sector_or_host_coverage
+QB433375.1	Domestic Goose	USA: CA	2026-10-17	H5N1	1704	0.0	sector_or_host_coverage
+QB433391.1	Canada Goose	USA: CA	2026-10-01	H5N1	1704	0.0	sector_or_host_coverage
+QB433399.1	Great horned Owl	USA: CA	2026-10-01	H5N1	1704	0.0	sector_or_host_coverage
+QB433423.1	American White Pelican	USA: CA	2026-10-19	H5N1	1704	0.0	sector_or_host_coverage
+QB433431.1	Canada Goose	USA: CA	2026-10-19	H5N1	1704	0.0	sector_or_host_coverage
+QB433439.1	Pheasant	USA: KS	2026-10-15	H5N1	1704	0.0	sector_or_host_coverage
+QB433447.1	duck	USA: KS	2026-10-15	H5N1	1704	0.0	sector_or_host_coverage
+QB433455.1	Peregrine Falcon	USA: MN	2026-10-12	H5N1	1704	0.0	sector_or_host_coverage
+QB433463.1	blue-winged Teal	USA: KS	2026-10-10	H5N1	1704	0.0	sector_or_host_coverage
+QB433471.1	blue-winged Teal	USA: KS	2026-10-10	H5N1	1704	0.0	sector_or_host_coverage
+QB433479.1	turkey	USA: ND	2026-10-20	H5N1	1704	0.0	sector_or_host_coverage
+QB433503.1	turkey	USA: SD	2026-10-19	H5N1	1704	0.0	sector_or_host_coverage
+QB433527.1	Mink	USA: MN	2026-09-14	H5N1	1704	0.0	sector_or_host_coverage
+QB433599.1	Bald Eagle	USA: unk	2024-11-21	H5N1	1704	0.0	geo_needs_harmonisation
+QB433607.1	Black Vulture	USA: AR	2026-09-17	H5N1	1704	0.0	sector_or_host_coverage

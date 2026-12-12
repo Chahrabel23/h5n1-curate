@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.snakemake/
+*.egg-info/
+.venv/
+data/*.gb
+data/fetch_manifest.json
+results/
+.work/
+.pytest_cache/

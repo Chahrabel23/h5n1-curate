@@ -1,0 +1,68 @@
+host_verbatim	host_scientific_name	host_common_name	host_ncbi_taxid	host_category	sector
+homo sapiens	Homo sapiens	human	9606	human	human
+bos taurus	Bos taurus	cattle	9913	livestock	animal
+cattle	Bos taurus	cattle	9913	livestock	animal
+dairy cow	Bos taurus	cattle	9913	livestock	animal
+swine	Sus scrofa	pig	9823	livestock	animal
+chicken	Gallus gallus	chicken	9031	poultry	animal
+gallus gallus	Gallus gallus	chicken	9031	poultry	animal
+turkey	Meleagris gallopavo	turkey	9103	poultry	animal
+guinea fowl	Numida meleagris	helmeted guineafowl	8996	poultry	animal
+guineafowl	Numida meleagris	helmeted guineafowl	8996	poultry	animal
+peafowl	Pavo cristatus	Indian peafowl	9049	poultry	animal
+pheasant	Phasianus colchicus	common pheasant	9054	poultry	animal
+pigeon	Columba livia	rock dove	8932	poultry	animal
+domestic goose	Anser anser	domestic goose	8843	poultry	animal
+chinese goose	Anser cygnoides	swan goose	8845	poultry	animal
+muscovy duck	Cairina moschata	Muscovy duck	8855	poultry	animal
+cat	Felis catus	domestic cat	9685	companion_animal	animal
+domestic cat	Felis catus	domestic cat	9685	companion_animal	animal
+feral cat	Felis catus	domestic cat	9685	companion_animal	animal
+felis catus	Felis catus	domestic cat	9685	companion_animal	animal
+mink	Neogale vison	American mink	452646	farmed_fur_animal	animal
+mallard duck	Anas platyrhynchos	mallard	8839	wild_bird	animal
+anas platyrhynchos	Anas platyrhynchos	mallard	8839	wild_bird	animal
+duck	Anas sp.	duck, unspecified	8835	wild_bird	animal
+wood duck	Aix sponsa	wood duck	8833	wild_bird	animal
+harlequin duck	Histrionicus histrionicus	harlequin duck	68165	wild_bird	animal
+northern pintail	Anas acuta	northern pintail	28680	wild_bird	animal
+northern shoveler	Spatula clypeata	northern shoveler	75838	wild_bird	animal
+blue-winged teal	Spatula discors	blue-winged teal	75842	wild_bird	animal
+cinnamon teal	Spatula cyanoptera	cinnamon teal	75840	wild_bird	animal
+green-winged teal	Anas crecca	Eurasian teal	75839	wild_bird	animal
+hooded merganser	Lophodytes cucullatus	hooded merganser	279951	wild_bird	animal
+canada goose	Branta canadensis	Canada goose	8853	wild_bird	animal
+goose	Anser sp.	goose, unspecified	8842	wild_bird	animal
+wild goose	Anser sp.	goose, unspecified	8842	wild_bird	animal
+swan	Cygnus sp.	swan, unspecified	8867	wild_bird	animal
+mute swan	Cygnus olor	mute swan	8869	wild_bird	animal
+trumpeter swan	Cygnus buccinator	trumpeter swan	48397	wild_bird	animal
+whooperswan	Cygnus cygnus	whooper swan	219595	wild_bird	animal
+turkey vulture	Cathartes aura	turkey vulture	43455	wild_bird	animal
+black vulture	Coragyps atratus	black vulture	33614	wild_bird	animal
+bald eagle	Haliaeetus leucocephalus	bald eagle	52644	wild_bird	animal
+great horned owl	Bubo virginianus	great horned owl	56268	wild_bird	animal
+peregrine falcon	Falco peregrinus	peregrine falcon	8954	wild_bird	animal
+red-tailed hawk	Buteo jamaicensis	red-tailed hawk	56263	wild_bird	animal
+red-shouldered hawk	Buteo lineatus	red-shouldered hawk	223475	wild_bird	animal
+american magpie	Pica hudsonia	black-billed magpie	158052	wild_bird	animal
+american white pelican	Pelecanus erythrorhynchos	American white pelican	33618	wild_bird	animal
+california gull	Larus californicus	California gull	126681	wild_bird	animal
+red-billed gull	Chroicocephalus scopulinus	red-billed gull	126716	wild_bird	animal
+sea gull	Larus sp.	gull, unspecified	8911	wild_bird	animal
+larus dominicanus	Larus dominicanus	kelp gull	37036	wild_bird	animal
+chroicocephalus genei	Chroicocephalus genei	slender-billed gull	1569666	wild_bird	animal
+sterna hirundinacea	Sterna hirundinacea	South American tern	227186	wild_bird	animal
+thalasseus maximus	Thalasseus maximus	royal tern	555356	wild_bird	animal
+thalasseus eurygnatha	Thalasseus eurygnathus	Cabot's tern	245877	wild_bird	animal
+leucocarbo atriceps	Leucocarbo atriceps	imperial shag	555309	wild_bird	animal
+south polar skua	Stercorarius maccormicki	south polar skua	395889	wild_bird	animal
+black-headed ibis	Threskiornis melanocephalus	black-headed ibis	425371	wild_bird	animal
+painted stork	Mycteria leucocephala	painted stork	52781	wild_bird	animal
+southern elephant seal	Mirounga leonina	southern elephant seal	9715	marine_mammal	animal
+harbor seal	Phoca vitulina	harbour seal	9720	marine_mammal	animal
+otaria byronia	Otaria flavescens	South American sea lion	161932	marine_mammal	animal
+alectorobius maritimus	Alectorobius maritimus	seabird soft tick	1478107	arthropod	animal
+environmental				environmental	environmental
+				unknown	unknown
+u				unknown	unknown

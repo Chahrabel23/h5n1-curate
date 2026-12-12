@@ -1,0 +1,125 @@
+# QC thresholds for influenza A H5N1 segment 4 (HA) nucleotide records.
+#
+# Every threshold is versioned and carries the reason it holds the value it does.
+# Changing a number here is a release: bump `version`, add a `changelog` entry, and
+# re-run `pytest`, which compares the pipeline against the frozen expectations in
+# tests/fixtures/expected_qc.tsv. If a threshold moves, that file has to move with it,
+# so no threshold can drift without someone noticing.
+
+version: "1.1.0"
+updated: "2026-12-12"
+applies_to:
+  organism: "Influenza A virus"
+  segment: 4
+  gene: "HA"
+  reference: "NC_007362.1"   # A/goose/Guangdong/1/1996 (H5N1), HA, 1760 nt, CDS 22..1728
+
+# ---------------------------------------------------------------------------
+# Rules. severity: fail -> excluded from the curated set; warn -> kept, flagged.
+# ---------------------------------------------------------------------------
+rules:
+
+  length_min:
+    value: 1600
+    severity: fail
+    rationale: >
+      The HA CDS of the reference is 1707 nt. Records below 1600 nt cannot carry a
+      complete CDS, so they cannot be used for the lineage and cleavage-site work the
+      curated set is built for. 1600 rather than 1707 because a handful of otherwise
+      complete submissions trim a few dozen bases of UTR at each end.
+
+  length_max:
+    value: 1850
+    severity: fail
+    rationale: >
+      Records longer than 1850 nt are nearly always a concatenation, a vector-contaminated
+      submission, or a multi-segment deposit mislabelled as segment 4. The longest clean
+      HA records seen in the benchmark set reach 1779 nt, so 1850 leaves headroom without
+      admitting assembly artefacts.
+
+  ambiguous_fraction_warn:
+    value: 0.005
+    severity: warn
+    rationale: >
+      Above 0.5% ambiguous bases (anything outside ACGT) the record is still usable for
+      clade assignment but no longer safe for per-site mutation calls. Flagged rather than
+      dropped, because for a rare host or an under-sampled country a degraded sequence is
+      often the only record there is.
+
+  ambiguous_fraction_fail:
+    value: 0.02
+    severity: fail
+    rationale: >
+      2% of 1700 nt is roughly 34 ambiguous positions. Past that the sequence fails both
+      clade assignment and mutation calling, and in practice indicates a consensus called
+      from coverage too low to trust.
+
+  terminal_n_run_warn:
+    value: 30
+    severity: warn
+    rationale: >
+      A run of 20-30 N at one end is a normal primer-trimming artefact. A longer run means
+      the submitter padded the record to a fixed length, which inflates the apparent
+      sequence length and silently passes length_min.
+
+  cds_complete:
+    value: true
+    severity: warn
+    rationale: >
+      The CDS is checked by translating the longest ORF: start codon present, no internal
+      stop, length a multiple of three, and within 5% of the reference protein length. A
+      warn rather than a fail because genuine sequencing of a defective or partial genome
+      is a real observation, not necessarily a data error, and curators should see it
+      rather than have it silently removed.
+
+  divergence_from_reference_warn:
+    value: 0.18
+    severity: warn
+    rationale: >
+      The reference is the 1996 Goose/Guangdong prototype, so contemporary 2.3.4.4b
+      sequences sit at roughly 11-14% nucleotide divergence from it. Above 18% the record
+      is probably not H5 at all. This is the rule that catches the off-target H9N2, H1N1
+      and H3N2 records that an H5N1 text query returns, independently of the subtype
+      annotation, which is itself sometimes wrong or absent.
+
+  divergence_from_reference_fail:
+    value: 0.30
+    severity: fail
+    rationale: >
+      Beyond 30% the sequence shares no meaningful similarity with H5 HA and is a
+      different gene or a different virus.
+
+  subtype_declared:
+    value: "H5N1"
+    severity: warn
+    rationale: >
+      Flags any record whose own serotype or description does not declare H5N1. Kept as a
+      warn and reported next to the divergence flag on purpose: the two disagree often
+      enough that a curator wants to see both, rather than trust either alone.
+
+# ---------------------------------------------------------------------------
+# Metadata completeness. These never fail a record; they drive the report, which is
+# what a curator actually acts on.
+# ---------------------------------------------------------------------------
+metadata_rules:
+  required_fields:
+    - host_sector
+    - geo_loc_country_iso3166_alpha3
+    - sample_collection_date
+  date_precision_warn: "year"
+  rationale: >
+      A record with no host, no country, or a collection date resolved only to the year
+      can still sit in the curated set, but it cannot contribute to a time-resolved tree
+      or to any One Health comparison across sectors. The report counts these separately
+      so the gap is visible instead of implicit.
+
+changelog:
+  - version: "1.1.0"
+    date: "2026-12-12"
+    change: >
+      Added divergence_from_reference_warn/fail and subtype_declared after off-target
+      subtypes (H9N2, H1N1, H3N2, H1N2) were found among records returned by an H5N1
+      query. Lowered ambiguous_fraction_warn from 0.01 to 0.005.
+  - version: "1.0.0"
+    date: "2026-12-10"
+    change: "Initial thresholds: length, ambiguity, terminal N runs, CDS integrity."

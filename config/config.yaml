@@ -1,0 +1,12 @@
+# Paths and run settings. Nothing here changes what counts as a pass; that lives in
+# config/qc_thresholds.yaml so the thresholds can be versioned on their own.
+
+accessions: resources/accessions.txt
+reference: resources/reference/NC_007362.1.fasta
+vocab_dir: resources/vocab
+thresholds: config/qc_thresholds.yaml
+outdir: results
+
+# An NCBI API key raises the E-utilities rate limit from 3 to 10 requests/second.
+# Leave empty to run without one; set it in the environment rather than committing it.
+ncbi_api_key: ""

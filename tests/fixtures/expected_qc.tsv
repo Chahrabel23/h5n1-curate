@@ -1,0 +1,223 @@
+accession	declared_subtype	length	ambiguous_fraction	divergence	cds_complete	host_sector	sample_collection_date_precision	qc_status	qc_failed_rules	qc_warned_rules	metadata_flags
+DQ997253.1	H5N1	1779	0.0	0.023295	True	unknown	unknown	pass			host_missing;collection_date_missing
+FJ750571.1	H5N2	1695	0.0	0.071976	True	animal	day	warn		subtype_declared	
+FJ805962.1	H1N1	1745	0.0	0.356688	True	animal	year	fail	divergence_from_reference_fail	subtype_declared	collection_date_year_only
+HM440083.1	H5N1	1707	0.0	0.046866	True	animal	year	pass			collection_date_year_only
+HM440099.1	H5N1	1707	0.0	0.046866	True	animal	year	pass			collection_date_year_only
+HM440107.1	H5N1	1707	0.0	0.046866	True	animal	year	pass			collection_date_year_only
+HM440115.1	H5N1	1707	0.0	0.049795	True	animal	year	pass			collection_date_year_only
+HM440131.1	H5N1	1707	0.0	0.050381	True	animal	year	pass			collection_date_year_only
+HM440139.1	H5N1	1707	0.000586	0.05041	True	animal	year	pass			collection_date_year_only
+HQ104926.1	H1N1	1721	0.0	0.353318	True	human	month	fail	divergence_from_reference_fail	subtype_declared	
+HQ111364.1	H1N1	1701	0.0	0.35159	True	human	month	fail	divergence_from_reference_fail	subtype_declared	
+JN634875.1	H5N1	1778	0.0	0.033523	True	animal	year	pass			collection_date_year_only
+KM027999.1	H5N1	1707	0.0	0.077914	True	animal	day	pass			
+PQ278123.1	H5N1	1747	0.0	0.103508	True	animal	day	pass			
+PQ435218.1	H5N1	1733	0.0	0.109059	True	human	day	pass			
+PQ468757.1	H5N1	1735	0.0	0.108934	True	human	day	pass			
+PQ493718.1	H5N1	1751	0.000571	0.110857	True	human	day	pass			
+PQ524068.1	H5N1	1735	0.0	0.10951	True	human	day	pass			
+PQ525413.1	H5N1	1733	0.0	0.098673	True	human	day	pass			
+PQ525416.1	H5N1	1735	0.0	0.098559	True	human	day	pass			
+PQ525420.1	H5	1733	0.0	0.098673	True	human	day	warn		subtype_declared	
+PQ573554.1	H5N1	1751	0.0	0.100514	True	human	day	pass			
+PQ573562.1	H5N1	1751	0.0	0.100514	True	human	day	pass			
+PQ615335.1	H5N1	1733	0.0	0.109059	True	human	day	pass			
+PQ615343.1	H5N1	1751	0.0	0.110223	True	human	day	pass			
+PQ615353.1	H5N1	1751	0.0	0.110794	True	human	day	pass			
+PQ615366.1	H5N1	1751	0.0	0.100514	True	human	day	pass			
+PQ686577.1	H5N1	1715	0.0	0.108455	False	human	day	warn		cds_complete	
+PQ686583.1	H5N1	1733	0.0	0.110214	True	human	day	pass			
+PQ686586.1	H5N1	1735	0.068588	0.107054	True	human	day	fail	ambiguous_fraction_fail		
+PQ686588.1	H5N1	1751	0.0	0.110223	True	human	day	pass			
+PQ686604.1	H5N1	1751	0.0	0.109652	True	human	day	pass			
+PQ687558.1	H5N1	1715	0.0	0.109621	False	human	day	warn		cds_complete	
+PQ773299.1	H5N1	1735	0.0	0.107781	True	human	day	pass			
+PQ790077.1	H5N1	1751	0.0	0.110223	True	human	day	pass			
+PQ809558.1	H5N1	1751	0.001142	0.100629	True	human	day	pass			
+PQ885521.1	H5N1	1751	0.0	0.100514	True	human	day	pass			
+PV033329.1	H5N1	1704	0.000587	0.110981	True	human	month	pass			
+PV113341.1	H5N1	1749	0.0	0.098342	True	human	day	pass			
+PV132390.1	H5N1	1704	0.0	0.107981	True	animal	day	pass			
+PV132398.1	H5N1	1704	0.0	0.109155	True	animal	day	pass			
+PV132406.1	H5N1	1704	0.002934	0.108299	True	animal	day	pass			
+PV132422.1	H5N1	1704	0.0	0.109155	True	animal	day	pass			
+PV133375.1	H5N1	1704	0.0	0.110915	True	animal	day	pass			
+PV162488.1	H5N1	1704	0.0	0.107981	True	animal	day	pass			
+PV344195.1	H5N1	1751	0.0	0.098801	True	human	day	pass			
+PV601935.1	H5N1	1737	0.0	0.108233	True	animal	month	pass			
+PV601943.1	H5N1	1737	0.0	0.108808	True	animal	month	pass			
+PV601959.1	H5N1	1704	0.0	0.108568	False	animal	month	warn		cds_complete	
+PV612029.1	H5N1	1704	0.0	0.100352	True	human	day	pass			
+PV643498.1	H5N1	1704	0.0	0.109155	True	animal	day	pass			
+PV643514.1	H5N1	1704	0.0	0.109155	True	animal	day	pass			
+PV643522.1	H5N1	1704	0.0	0.109155	True	animal	day	pass			
+PV716315.1	H5N1	1771	0.001129	0.111048	True	animal	day	pass			
+PV717655.1	H5N1	1755	0.0	0.108386	True	animal	day	pass			
+PV717669.1	H5N1	1755	0.0	0.107815	True	animal	day	pass			
+PV717677.1	H5N1	1755	0.0	0.107815	True	animal	day	pass			
+PV717685.1	H5N1	1755	0.104843	0.104525	True	animal	day	fail	ambiguous_fraction_fail		
+PV717725.1	H5N1	1755	0.0	0.107245	True	animal	day	pass			
+PV717757.1	H5N1	1755	0.0	0.108956	True	animal	day	pass			
+PV717773.1	H5N1	1755	0.0	0.107815	True	animal	day	pass			
+PV717781.1	H5N1	1755	0.0	0.108386	True	animal	day	pass			
+PV864981.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PV864994.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PV865013.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PV865027.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PV865038.1	H5N1	1704	0.0	0.111502	True	animal	day	pass			
+PV865058.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PV865079.1	H5N1	1704	0.0	0.114437	True	animal	day	pass			
+PV865089.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PV865099.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PV865133.1	H5N1	1704	0.0	0.11385	True	animal	day	pass			
+PX279431.1	H5N1	1713	0.0	0.1115	False	human	day	warn		cds_complete	
+PX279438.1	H5N1	1733	0.001731	0.110405	True	human	day	pass			
+PX393443.1	H1N1	1700	0.0	0.357101	False	animal	day	fail	divergence_from_reference_fail	cds_complete;subtype_declared	
+PX393444.1	H1N2	1700	0.0	0.352038	False	animal	day	fail	divergence_from_reference_fail	cds_complete;subtype_declared	
+PX393445.1	H1N2	1695	0.0	0.362559	True	animal	day	fail	divergence_from_reference_fail	subtype_declared	
+PX393446.1	H1N2	1694	0.0	0.346817	False	animal	day	fail	divergence_from_reference_fail	cds_complete;subtype_declared	
+PX393447.1	H3N2	1699	0.0	0.493452	False	animal	day	fail	divergence_from_reference_fail	cds_complete;subtype_declared	
+PX393448.1	H3N2	1699	0.0	0.475301	False	animal	day	fail	divergence_from_reference_fail	cds_complete;subtype_declared	
+PX393449.1	H3N2	1699	0.0	0.487747	False	animal	day	fail	divergence_from_reference_fail	cds_complete;subtype_declared	
+PX622523.1	H5N1	1753	0.0	0.110097	True	animal	day	pass			
+PX622531.1	H5N1	1751	0.002856	0.107675	True	animal	day	pass			
+PX632395.1	H5N1	1751	0.001142	0.108062	True	environmental	day	pass			host_inferred_from_isolation_source
+PX632403.1	H9N2	1735	0.0	0.416667	True	environmental	day	fail	divergence_from_reference_fail	subtype_declared	host_inferred_from_isolation_source
+PX632411.1	H9N2	1684	0.0	0.416268	True	unknown	day	fail	divergence_from_reference_fail	subtype_declared	host_missing
+PX632419.1	H9N2	1684	0.0	0.416866	True	unknown	day	fail	divergence_from_reference_fail	subtype_declared	host_missing
+PX632427.1	H5N1	1751	0.0	0.107367	True	unknown	day	pass			host_missing
+PX632435.1	H9N2	1735	0.0	0.416667	True	environmental	day	fail	divergence_from_reference_fail	subtype_declared	host_inferred_from_isolation_source
+PX632443.1	H9N2	1735	0.0	0.416667	True	environmental	day	fail	divergence_from_reference_fail	subtype_declared	host_inferred_from_isolation_source
+PX632451.1	H9N2	1735	0.0	0.416667	True	environmental	day	fail	divergence_from_reference_fail	subtype_declared	host_inferred_from_isolation_source
+PX781776.1	H5N1	1769	0.0	0.105862	True	animal	month	pass			
+PX809199.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PX810008.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+PX817273.1	H5N1	1704	0.0	0.102113	True	animal	day	pass			
+PX821621.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+PX823149.1	H5N1	1704	0.0	0.102113	True	animal	day	pass			
+PX823173.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PX823197.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PX826086.1	H5N1	1704	0.0	0.100352	True	animal	day	pass			
+PX826126.1	H5N1	1704	0.0	0.100352	True	animal	day	pass			
+PX846046.1	H5N1	1776	0.0	0.112692	True	animal	day	pass			
+PX846094.1	H5N1	1776	0.0	0.110985	True	animal	day	pass			
+PX956739.1	H5N1	1704	0.0	0.100352	True	animal	day	pass			
+PX956755.1	H5N1	1772	0.0	0.099602	True	animal	day	pass			
+PX956763.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PX956787.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PX956795.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PZ009186.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PZ009538.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PZ039207.1	H5N1	1704	0.0	0.109155	True	human	month	pass			
+PZ039251.1	H5N1	1704	0.0	0.101526	True	human	month	pass			
+PZ039261.1	H5N1	1701	0.0	0.47209	True	human	month	fail	divergence_from_reference_fail		
+PZ154008.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+PZ225338.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+PZ225361.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+PZ346228.1	H5N1	1770	0.0	0.099602	True	animal	day	pass			
+PZ346244.1	H5N1	1770	0.0	0.101878	True	animal	day	pass			
+PZ346252.1	H5N1	1770	0.0	0.100171	True	animal	day	pass			
+PZ346260.1	H5N1	1770	0.0	0.100171	True	animal	day	pass			
+PZ346268.1	H5N1	1770	0.0	0.098463	True	animal	day	pass			
+PZ360765.1	H5N1	1704	0.0	0.109155	True	animal	day	pass			
+PZ871773.1	H5N1	1751	0.0	0.109081	True	human	day	pass			
+PZ884201.1	H5N1	1751	0.0	0.108509	True	animal	day	pass			
+QB062332.1	H5N1	1704	0.0	0.109742	True	animal	day	pass			
+QB062340.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB062348.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB062356.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB062364.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB062372.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB062404.1	H5N1	1704	0.0	0.110915	True	animal	day	pass			
+QB062420.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB062428.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB062452.1	H5N1	1704	0.0	0.110329	True	animal	day	pass			
+QB113899.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB113915.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB113931.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB133301.1	H5N1	1704	0.0	0.107981	True	environmental	year	pass			collection_date_year_only
+QB133309.1	H5N1	1704	0.0	0.107981	True	environmental	year	pass			collection_date_year_only
+QB133317.1	H5N1	1704	0.0	0.107981	True	environmental	year	pass			collection_date_year_only
+QB133343.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB184952.1	H5N1	1704	0.0	0.109742	True	animal	day	pass			
+QB184960.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB185016.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB185024.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB185040.1	H5N1	1704	0.0	0.10446	True	animal	day	pass			
+QB222559.1	H5N1	1747	0.0	0.108185	True	animal	day	pass			
+QB228047.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB228111.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB228143.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB228183.1	H5N1	1704	0.0	0.109742	True	animal	day	pass			
+QB332481.1	H5N1	1760	0.0	0.117882	True	animal	day	pass			
+QB336909.1	H5N1	1704	0.0	0.102113	True	animal	day	pass			
+QB336925.1	H5N1	1704	0.0	0.100352	True	animal	day	pass			
+QB336933.1	H5N1	1704	0.0	0.100352	True	animal	day	pass			
+QB336957.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB337037.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB337085.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB337181.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB338042.1	H5N1	1749	0.0	0.106407	True	animal	day	pass			
+QB366729.1	H5N1	1751	0.0	0.111936	True	human	day	pass			
+QB371263.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB371295.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB371319.1	H5N1	1704	0.0	0.099178	True	animal	day	pass			
+QB371351.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB371391.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB371407.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB375042.1	H5N1	1751	0.0	0.110794	True	animal	day	pass			
+QB375070.1	H5N1	1751	0.0	0.11422	True	environmental	day	pass			host_inferred_from_isolation_source
+QB375088.1	H5N1	1751	0.0	0.11422	True	environmental	day	pass			host_inferred_from_isolation_source
+QB375130.1	H5N1	1751	0.0	0.114792	True	animal	day	pass			
+QB383049.1	H5N1	1751	0.0	0.111936	True	human	day	pass			
+QB383766.1	H5N1	1704	0.004108	0.104891	True	animal	day	pass			
+QB400728.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB400776.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB400784.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB400800.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB400840.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB400872.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB400880.1	H5N1	1704	0.0	0.102113	True	animal	day	pass			
+QB400976.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB401000.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB401056.1	H5N1	1704	0.0	0.105634	True	animal	day	pass			
+QB401080.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB401096.1	H5N1	1704	0.0	0.102113	True	animal	day	pass			
+QB401120.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB401128.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB432735.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB432743.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB432887.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB432911.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB432919.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB432927.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB432935.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB432983.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB433127.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433159.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB433191.1	H5N1	1704	0.0	0.102113	True	animal	day	pass			
+QB433199.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB433215.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB433223.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB433239.1	H5N1	1704	0.0	0.103286	True	animal	day	pass			
+QB433247.1	H5N1	1704	0.0	0.10446	True	animal	day	pass			
+QB433287.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB433311.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433319.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB433327.1	H5N1	1704	0.0	0.105047	True	animal	day	pass			
+QB433375.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB433391.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB433399.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433423.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB433431.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			
+QB433439.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433447.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433455.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433463.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433471.1	H5N1	1704	0.0	0.100352	True	animal	day	pass			
+QB433479.1	H5N1	1704	0.0	0.1027	True	animal	day	pass			
+QB433503.1	H5N1	1704	0.0	0.101526	True	animal	day	pass			
+QB433527.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			
+QB433599.1	H5N1	1704	0.0	0.100939	True	animal	day	pass			geo_subdivision_missing
+QB433607.1	H5N1	1704	0.0	0.103873	True	animal	day	pass			

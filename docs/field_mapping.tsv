@@ -1,0 +1,26 @@
+output_column	source	pha4ge_field	notes
+accession	GenBank LOCUS/VERSION	specimen_collector_sample_ID	The INSDC accession is used as the stable identifier. PHA4GE's own field expects a collector's ID, which public records rarely carry.
+isolate	/strain or /isolate	isolate	Verbatim. Influenza strain names encode host, place and year, but inconsistently, so they are not parsed.
+organism	/organism	organism	Verbatim.
+serotype	/serotype	NA	No PHA4GE equivalent. Retained because it is the submitter's own subtype claim and the pipeline tests it against sequence divergence.
+declared_subtype	/serotype, else record title	NA	Derived. The subtype the submitter declared, recovered from the title when /serotype is absent.
+host_verbatim	/host	host (scientific name)	Verbatim, kept so every mapping stays auditable.
+host_scientific_name	vocab/host.tsv	host (scientific name)	Normalised binomial.
+host_common_name	vocab/host.tsv	host (common name)
+host_ncbi_taxid	vocab/host.tsv	NA	Added for machine linkage. Resolved against NCBI Taxonomy; blank where no accepted name matched.
+host_category	vocab/host.tsv	NA	Finer than sector: poultry, livestock, wild_bird, companion_animal, marine_mammal, farmed_fur_animal, arthropod, human, environmental, unknown.
+host_sector	vocab/host.tsv	NA	human, animal, environmental or unknown. The One Health axis the set is built around.
+geo_loc_verbatim	/geo_loc_name	NA	Verbatim, before splitting.
+geo_loc_country	vocab/country.tsv	geo_loc_name (country)
+geo_loc_country_iso3166_alpha3	vocab/country.tsv	NA	Added for joining to external datasets.
+geo_loc_subdivision	vocab/subdivision.tsv	geo_loc_name (state/province/territory)	First-level administrative division. District-level verbatim values are rolled up to their parent division.
+geo_loc_subdivision_iso3166_2	vocab/subdivision.tsv	NA	Added for joining.
+geo_loc_remainder	/geo_loc_name	NA	Everything after the country, unparsed, so nothing the submitter wrote is discarded.
+sample_collection_date_verbatim	/collection_date	NA	Verbatim.
+sample_collection_date	derived	sample_collection_date	ISO 8601, truncated rather than padded: a month-precision date stays YYYY-MM.
+sample_collection_date_precision	derived	NA	day, month, year or unknown. PHA4GE has no precision field, but a truncated date is useless without one.
+anatomical_material	/isolation_source	anatomical_material	Verbatim. Covers swabs, milk, brain and water, so it spans PHA4GE's anatomical_material, body_product and environmental_material.
+length, ambiguous_bases, ambiguous_fraction, leading_n_run, trailing_n_run	derived	NA	QC metrics.
+cds_start, cds_end, cds_aa_length, cds_internal_stop, cds_complete	derived	NA	QC metrics.
+aligned_sites, mismatches, indel_sites, divergence	derived	NA	QC metrics, against the pinned reference.
+qc_status, qc_failed_rules, qc_warned_rules, metadata_flags	derived	NA	Verdict and the rules behind it.

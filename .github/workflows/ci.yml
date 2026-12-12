@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install -e ".[dev]"
+      - run: pip install -e ".[test]"
       # The regression test over the full benchmark set needs the GenBank file, which is
       # not committed. It skips cleanly when absent, so CI covers the unit tests and the
       # threshold-consistency checks without hitting NCBI on every push.

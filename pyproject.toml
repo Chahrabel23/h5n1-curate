@@ -12,7 +12,12 @@ license = { text = "MIT" }
 dependencies = ["biopython>=1.81", "pyyaml>=6.0"]
 
 [project.optional-dependencies]
-dev = ["pytest>=7.4", "snakemake>=8.0"]
+# Tests need nothing but pytest, so they run on every supported Python.
+test = ["pytest>=7.4"]
+# Snakemake drives the workflow and requires Python >= 3.11. It is kept out of
+# `test` so the library and its test suite stay installable on 3.10.
+workflow = ["snakemake>=8.0"]
+dev = ["h5n1curate[test,workflow]"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

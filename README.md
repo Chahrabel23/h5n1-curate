@@ -19,10 +19,14 @@ Four stages, driven by Snakemake:
 4. **Report** what passed, what did not, and which sector each loss came from.
 
 ```bash
-pip install -e ".[dev]"
+pip install -e ".[test,workflow]"   # or ".[test]" alone to run the tests without Snakemake
 snakemake -c1          # fetch, curate, report
 pytest                 # 56 tests, including a frozen regression over the whole set
 ```
+
+The library and its tests run on Python 3.10 and later. Snakemake itself needs 3.11 or
+later, which is why it sits in its own `workflow` extra rather than in the test
+dependencies.
 
 Outputs land in `results/`: `curated.tsv` (every record, verbatim and normalised fields
 side by side), `passed.tsv` (the usable subset), `flags.tsv` (one row per record per

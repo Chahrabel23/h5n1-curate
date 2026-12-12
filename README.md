@@ -41,11 +41,11 @@ On the 222-record benchmark set, under thresholds v1.1.0:
 The interesting part is the 19 failures and 6 warnings.
 
 **Seventeen records are not H5 at all.** An NCBI text query for H5N1 returns H9N2, H1N1,
-H1N2 and H3N2 records alongside the real ones. The pipeline catches them on divergence
-from a pinned H5 reference rather than on the subtype annotation, which matters because
-the annotation is not always right either.
+H1N2 and H3N2 records alongside the real ones. Sixteen of the seventeen declare a
+non-H5N1 subtype of their own, so an annotation filter would have removed them. The
+seventeenth is the interesting one.
 
-**One record is annotated H5N1 but carries an H3 HA.** `PZ039261.1` is deposited as
+**That seventeenth record is annotated H5N1 but carries an H3 HA.** `PZ039261.1` is deposited as
 A/Hong Kong/02/2022(H5N1), segment 4, from a human host. Its sequence sits 13.4%
 divergent from an H3N2 record in the same set and 47.2% from the H5 reference, and its
 annotated 566 aa protein is 86% identical to that H3N2 HA against 41 to 43% for every H5
@@ -73,8 +73,9 @@ asserts that the fixture's threshold version matches the config. Change a thresh
 without regenerating the fixture and the suite fails. The diff on that fixture is then the
 record of what the change actually did.
 
-**Vocabularies are TSV files.** `resources/vocab/` holds 67 host terms mapped to 48 taxa
-with NCBI Taxonomy IDs, 20 country spellings and 96 subdivision spellings. A curator adds
+**Vocabularies are TSV files.** `resources/vocab/` holds 67 host terms mapped to 55 taxa,
+each with an NCBI Taxonomy ID, plus 20 country spellings and 97 subdivision spellings covering 55
+distinct administrative divisions. A curator adds
 a province without touching Python, and the change arrives as a reviewable diff. In this
 set that work is not optional: 67 distinct host strings describe about 20 actual taxa,
 `Bos taurus` and `cattle` and `dairy cow` are one animal, `Mallard Duck` and
@@ -87,8 +88,8 @@ submitter wrote. Where a mapping fails, the record gets a flag such as
 
 **Dates are truncated, never padded.** `Nov-2024` becomes `2024-11` with precision
 `month`, not `2024-11-01`. Padding a partial date invents a day that nobody observed, and
-it is invisible downstream. The benchmark set has four date formats and 21 records at
-coarser than day precision.
+it is invisible downstream. The benchmark set has four date formats, 21 records at
+coarser than day precision and one whose date will not parse at all.
 
 **Failing is rare and loud; warning is normal.** Only length, heavy ambiguity and extreme
 divergence fail a record. An incomplete CDS, a declared subtype that disagrees with the
